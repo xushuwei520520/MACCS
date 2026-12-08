@@ -1,0 +1,32 @@
+MACCS Academic Research License
+
+Copyright (c) 2026 Shuwei Xu (GitHub @xushuwei520520)
+All rights reserved.
+
+Permission is granted to use, modify, and redistribute the MACCS
+software, in source or binary form, solely for non-commercial academic
+research, subject to the following conditions.
+
+1. Source redistributions must retain this copyright notice, the license
+   terms, and the disclaimer below.
+2. Binary redistributions must reproduce the same notice, terms, and
+   disclaimer in the documentation or other accompanying materials.
+3. The names of the copyright holder and contributors may be used to
+   endorse or promote products derived from the software only with
+   their prior written permission.
+
+Commercial use and commercial redistribution are prohibited under
+this license. Any use or redistribution by a for-profit entity is deemed
+commercial, including use for academic research.
+
+This license covers the original MACCS code owned by Shuwei Xu.
+Third-party materials are governed by their respective terms.
+This license grants no patent rights.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. TO THE
+EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER AND CONTRIBUTORS
+SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+ARISING FROM THE SOFTWARE OR ITS USE OR DISTRIBUTION, WHETHER
+IN CONTRACT, TORT, OR OTHERWISE.
