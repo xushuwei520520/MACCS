@@ -124,4 +124,4 @@ python scripts/main_results.py --manifest external.csv \
 
 ## Citation
 
-Shuwei Xu, Yuanfang Chen, Wanxu Chen, et al. *MACCS: A Ground-Truth-Free and Model-Agnostic Algorithm for Multi-Class Brain Tumor Segmentation Quality Assessment*.
+Shuwei Xu, Yuanfang Chen, Wanxu Chen, et al. *MACCS: a ground-truth-free and architecture-agnostic algorithm for brain tumor segmentation quality assessment*.
