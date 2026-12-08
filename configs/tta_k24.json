@@ -1,0 +1,278 @@
+[
+  {
+    "id": 0,
+    "name": "flip_axis2",
+    "description": "沿轴 2 翻转",
+    "transform": "flip",
+    "axis": 2
+  },
+  {
+    "id": 1,
+    "name": "combo_1",
+    "description": "翻转轴2",
+    "transform": "combo",
+    "operations": [
+      {
+        "transform": "flip",
+        "axis": 2
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "combo_2",
+    "description": "翻转轴1",
+    "transform": "combo",
+    "operations": [
+      {
+        "transform": "flip",
+        "axis": 1
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "combo_3",
+    "description": "缩放1.495",
+    "transform": "combo",
+    "operations": [
+      {
+        "transform": "scale",
+        "factor": 1.4945480915038523
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "combo_4",
+    "description": "旋转-8.4° + 翻转轴2",
+    "transform": "combo",
+    "operations": [
+      {
+        "transform": "rotate",
+        "angle": -8.350834392078323,
+        "axes": [
+          0,
+          1
+        ]
+      },
+      {
+        "transform": "flip",
+        "axis": 2
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "flip_axis2",
+    "description": "沿轴 2 翻转",
+    "transform": "flip",
+    "axis": 2
+  },
+  {
+    "id": 6,
+    "name": "flip_axis0",
+    "description": "沿轴 0 翻转",
+    "transform": "flip",
+    "axis": 0
+  },
+  {
+    "id": 7,
+    "name": "scale_0.919",
+    "description": "缩放 0.919",
+    "transform": "scale",
+    "factor": 0.9193668865811041
+  },
+  {
+    "id": 8,
+    "name": "flip_axis1",
+    "description": "沿轴 1 翻转",
+    "transform": "flip",
+    "axis": 1
+  },
+  {
+    "id": 9,
+    "name": "combo_9",
+    "description": "旋转-10.8° + 缩放1.278",
+    "transform": "combo",
+    "operations": [
+      {
+        "transform": "rotate",
+        "angle": -10.764246975114041,
+        "axes": [
+          0,
+          1
+        ]
+      },
+      {
+        "transform": "scale",
+        "factor": 1.2782844631778207
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "combo_10",
+    "description": "旋转-9.6°",
+    "transform": "combo",
+    "operations": [
+      {
+        "transform": "rotate",
+        "angle": -9.648800735999323,
+        "axes": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "scale_0.929",
+    "description": "缩放 0.929",
+    "transform": "scale",
+    "factor": 0.9293981188678689
+  },
+  {
+    "id": 12,
+    "name": "combo_12",
+    "description": "旋转9.1°",
+    "transform": "combo",
+    "operations": [
+      {
+        "transform": "rotate",
+        "angle": 9.090879834256835,
+        "axes": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "scale_1.165",
+    "description": "缩放 1.165",
+    "transform": "scale",
+    "factor": 1.1645839820180766
+  },
+  {
+    "id": 14,
+    "name": "combo_14",
+    "description": "旋转18.6°",
+    "transform": "combo",
+    "operations": [
+      {
+        "transform": "rotate",
+        "angle": 18.61021229056552,
+        "axes": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "combo_15",
+    "description": "旋转12.1° + 缩放1.491",
+    "transform": "combo",
+    "operations": [
+      {
+        "transform": "rotate",
+        "angle": 12.08787923016159,
+        "axes": [
+          0,
+          1
+        ]
+      },
+      {
+        "transform": "scale",
+        "factor": 1.4908208556203622
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "rotate_12.6",
+    "description": "旋转 12.6°",
+    "transform": "rotate",
+    "angle": 12.618457138193364,
+    "axes": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 17,
+    "name": "combo_17",
+    "description": "旋转-15.4°",
+    "transform": "combo",
+    "operations": [
+      {
+        "transform": "rotate",
+        "angle": -15.365237618994811,
+        "axes": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "combo_18",
+    "description": "缩放0.844",
+    "transform": "combo",
+    "operations": [
+      {
+        "transform": "scale",
+        "factor": 0.8444908452002166
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "flip_axis1",
+    "description": "沿轴 1 翻转",
+    "transform": "flip",
+    "axis": 1
+  },
+  {
+    "id": 20,
+    "name": "combo_20",
+    "description": "缩放1.299",
+    "transform": "combo",
+    "operations": [
+      {
+        "transform": "scale",
+        "factor": 1.2992713510560965
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "flip_axis2",
+    "description": "沿轴 2 翻转",
+    "transform": "flip",
+    "axis": 2
+  },
+  {
+    "id": 22,
+    "name": "flip_axis1",
+    "description": "沿轴 1 翻转",
+    "transform": "flip",
+    "axis": 1
+  },
+  {
+    "id": 23,
+    "name": "rotate_-18.7",
+    "description": "旋转 -18.7°",
+    "transform": "rotate",
+    "angle": -18.74283257253063,
+    "axes": [
+      1,
+      2
+    ]
+  }
+]
